@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contato | Livly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="./css/contato.css">
+</head>
+<body>
+        <div class="nav-container">
+            <nav>
+                <div class="logo">
+                    <p><i class="fa-solid fa-code"></i></p>
+                </div>
+                <div class="navPages">
+                    <a href="index.html">Inicío</a>
+                    <a href="sobre.html">Sobre o Grupo</a>
+                    <a href="projetos.html">Projetos</a>
+                    <a href="#">Contato</a>
+                </div>
+                <div class="navRedesSociais">
+                    <a href="https://github.com/Amanda1507" target="_blank"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.instagram.com/inx.mandy_/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="amanda.nunes5@aluno.cps.sp.gov.br"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </nav>
+        </div>
+
+  <main class="contato-pagina" id="contato">
+    <section class="contato-hero">
+      <div class="contato-chamada">
+        <span class="selo"><i class="fa-solid fa-paper-plane"></i> VAMOS CONVERSAR?</span>
+        <h1>Entre em <span>contato!</span></h1>
+        <p>Tem alguma dúvida, sugestão ou quer trocar uma ideia sobre nossos projetos? Mande uma mensagem. Será um prazer conversar com você!</p>
+        <a class="btn contato-cta" href="#formulario">Enviar uma mensagem <i class="fa-solid fa-arrow-right"></i></a>
+        <div class="mini-nota">
+          <i class="fa-regular fa-lightbulb"></i>
+          <span>Ideias, dúvidas e novas oportunidades são sempre bem-vindas.</span>
+        </div>
+      </div>
+      <div class="contato-ilustracao" aria-hidden="true">
+        <div class="ilustra-orbita orbita-um"></div>
+        <div class="ilustra-orbita orbita-dois"></div>
+        <div class="ilustra-card">
+          <div class="ilustra-topo"><span></span><span></span><span></span></div>
+          <div class="ilustra-icone"><i class="fa-solid fa-envelope-open-text"></i></div>
+          <div class="ilustra-linha linha-grande"></div>
+          <div class="ilustra-linha"></div>
+          <div class="ilustra-linha linha-curta"></div>
+          <div class="ilustra-assinatura"><i class="fa-solid fa-code"></i> Bora criar algo?</div>
+        </div>
+        <span class="brilho brilho-um">✦</span>
+        <span class="brilho brilho-dois">✦</span>
+        <span class="risco risco-um"></span>
+      </div>
+    </section>
+
+    <section class="contato-info-grid" aria-label="Canais de contato">
+      <a class="info-card" href="tel:+5512988441812">
+        <span class="info-icone"><i class="fa-solid fa-phone"></i></span>
+        <span class="info-texto"><strong>Telefone / WhatsApp</strong><span>+55 (12) 98844-1812</span><small>Toque para entrar em contato</small></span>
+        <i class="fa-solid fa-arrow-up-right-from-square info-seta"></i>
+      </a>
+      <a class="info-card" href="mailto:suporteprojetos936@gmail.com">
+        <span class="info-icone"><i class="fa-solid fa-envelope"></i></span>
+        <span class="info-texto"><strong>E-mail</strong><span>suporteprojetos936@gmail.com</span><small>Envie sua mensagem por e-mail</small></span>
+        <i class="fa-solid fa-arrow-up-right-from-square info-seta"></i>
+      </a>
+      <div class="info-card info-estatico">
+        <span class="info-icone"><i class="fa-solid fa-users"></i></span>
+        <span class="info-texto"><strong>Nosso grupo</strong><span>Projetos e criatividade</span><small>Conectando ideias e tecnologia</small></span>
+        <i class="fa-solid fa-star info-seta"></i>
+      </div>
+    </section>
+
+    <section class="contato-conteudo" id="formulario">
+      <div class="contato-lateral">
+        <span class="selo">FALE COM A GENTE</span>
+        <h2>Sua mensagem pode começar uma <span>nova ideia.</span></h2>
+        <p>Preencha o formulário ao lado com seus dados e o assunto. Ao enviar, seu aplicativo de e-mail será aberto com a mensagem pronta para encaminhar.</p>
+        <div class="dica-contato">
+          <span class="dica-icone"><i class="fa-solid fa-comments"></i></span>
+          <div><strong>Vamos manter contato?</strong><p>Estamos abertos a conversar sobre tecnologia, desenvolvimento web e ideias para novos projetos.</p></div>
+        </div>
+        <div class="contato-detalhe"><i class="fa-solid fa-clock"></i><span>Retorno: assim que possível</span></div>
+        <div class="contato-detalhe"><i class="fa-solid fa-location-dot"></i><span>Brasil</span></div>
+      </div>
+
+      <form class="form-contato" id="formContato">
+        <div class="form-cabecalho">
+          <span class="form-icone"><i class="fa-solid fa-message"></i></span>
+          <div><h2>Envie uma mensagem</h2><p>Os campos com * são obrigatórios.</p></div>
+        </div>
+        <div class="form-linha">
+          <div class="campo-contato">
+            <label for="nome">Seu nome *</label>
+            <input type="text" id="nome" name="nome" placeholder="Como podemos te chamar?" required minlength="2">
+          </div>
+          <div class="campo-contato">
+            <label for="email">Seu e-mail *</label>
+            <input type="email" id="email" name="email" placeholder="voce@email.com" required>
+          </div>
+        </div>
+        <div class="campo-contato">
+          <label for="assunto">Assunto *</label>
+          <select id="assunto" name="assunto" required>
+            <option value="">Selecione um assunto</option>
+            <option>Dúvida sobre um projeto</option>
+            <option>Sugestão ou feedback</option>
+            <option>Parceria ou oportunidade</option>
+            <option>Outro assunto</option>
+          </select>
+        </div>
+        <div class="campo-contato">
+          <label for="mensagem">Sua mensagem *</label>
+          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..." required minlength="10"></textarea>
+        </div>
+        <button class="btn btn-enviar" type="submit">Preparar e-mail <i class="fa-solid fa-paper-plane"></i></button>
+        <p class="aviso-form"><i class="fa-solid fa-lock"></i> Seus dados serão usados apenas para responder à sua mensagem.</p>
+        <p class="status-form" id="statusForm" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="contato-final">
+      <div class="final-icone"><i class="fa-solid fa-code"></i></div>
+      <div><h2>Obrigado pela visita!</h2><p>Todo projeto começa com uma conversa. Esperamos falar com você em breve.</p></div>
+      <a href="#contato" class="btn">Voltar ao início <i class="fa-solid fa-arrow-up"></i></a>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Conectando pessoas, ideias e tecnologia.</p>
+    <p class="autora">Livly · Portfólio de Projetos</p>
+  </footer>
+  <script src="./js/contato.js" defer></script>
+</body>
+</html>
